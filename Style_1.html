@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page | Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #000000;
+            --surface: #000000;
+            --border: #222222;
+            --border-hover: #ffffff;
+            --text-main: #ffffff;
+            --text-dim: #888888;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 440px;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        header {
+            text-align: left;
+            margin-bottom: 25px;
+            border-left: 3px solid var(--text-main);
+            padding-left: 20px;
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            margin-top: 5px;
+            line-height: 1.4;
+        }
+
+        .status-notice {
+            background: #0a0a0a;
+            border: 1px solid var(--border);
+            padding: 12px 16px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin-top: 5px;
+            flex-shrink: 0;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        .notice-text {
+            font-size: 0.75rem;
+            line-height: 1.5;
+            color: var(--text-dim);
+            font-family: monospace;
+        }
+
+        .notice-text b { color: var(--text-main); }
+
+        .category-label {
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--text-main);
+            letter-spacing: 0.2em;
+            margin: 30px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .item-link {
+            display: flex;
+            flex-direction: column;
+            padding: 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            text-decoration: none;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        /* Highlight untuk Item Utama */
+        .item-link.featured {
+            border: 2px solid var(--text-main);
+            background: #ffffff;
+        }
+
+        .item-link.featured .item-title, 
+        .item-link.featured .item-label { color: #000000; }
+        
+        .item-link.featured .external-icon { color: #000000; }
+
+        .item-link:hover {
+            border-color: var(--border-hover);
+            transform: translateX(4px);
+        }
+
+        .item-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .item-title {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .external-icon {
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 0.7rem;
+            color: var(--text-dim);
+            text-align: center;
+            border-top: 1px dashed var(--border);
+            padding-top: 20px;
+            letter-spacing: 0.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>PROJECT_NAME</h1>
+            <div class="subtitle">Deskripsi singkat project atau komunitas Anda di sini.</div>
+        </header>
+
+        <div class="status-notice">
+            <div class="pulse-dot"></div>
+            <div class="notice-text">
+                <b>SYSTEM STATUS:</b> Online. Direktori publik tersedia untuk umum.
+            </div>
+        </div>
+
+        <main>
+            <div class="category-label">
+                <span>PRIMARY_LINK</span>
+                <span>01</span>
+            </div>
+            <div class="links-container">
+                <a class="item-link featured" href="#">
+                    <span class="item-label">MAIN ACTION</span>
+                    <span class="item-title">Hubungi Admin / Join Bot</span>
+                    <span class="external-icon">↗</span>
+                </a>
+            </div>
+
+            <div class="category-label">
+                <span>SOCIAL_RESOURCES</span>
+                <span>LIST</span>
+            </div>
+            <div class="links-container">
+                <a class="item-link" href="#">
+                    <span class="item-label">01 / PLATFORM</span>
+                    <span class="item-title">Nama Link Sosial Media</span>
+                    <span class="external-icon">↗</span>
+                </a>
+                
+                <a class="item-link" href="#">
+                    <span class="item-label">02 / PLATFORM</span>
+                    <span class="item-title">Nama Link Sosial Media</span>
+                    <span class="external-icon">↗</span>
+                </a>
+
+                </div>
+        </main>
+
+        <footer>
+            VER. 1.0 // BUILT BY USER // 2026
+        </footer>
+    </div>
+</body>
+</html>
